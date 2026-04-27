@@ -1,0 +1,11 @@
+StudentID,FullName,Email,Age,Course,Mark
+1,John Doe,john@gmail.com,20,IT,75
+2,Jane Smith,jane@gmail.com,21,CS,88
+3,Bob Lee,,22,IT,90
+4,Alice Brown,alice@gmail.com,,CS,85
+5,Tom White,tom@gmail.com,23,,78
+6,Sarah Green,sarah@gmail.com,20,IT,
+7,Mark Black,mark@gmail.com,21,CS,92
+8,John Doe,john@gmail.com,20,IT,75
+9,Lisa Blue,lisa@gmail.com,22,CS,81
+10,,noemail@gmail.com,23,IT,70
